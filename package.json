@@ -1,0 +1,10 @@
+{
+  "name": "dsh-session-compact",
+  "version": "0.1.0",
+  "description": "DSH session-log slimming: rewrite a session log down to its visible conversation on open, keeping turn/step skeleton and tool/result pairing intact.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["deepseek-harness", "dsh-plugin", "session", "log", "compaction"],
+  "peerDependencies": {}
+}
